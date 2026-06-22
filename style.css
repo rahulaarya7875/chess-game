@@ -1,0 +1,33 @@
+body {
+  background-color: rgb(6, 6, 119);
+  color: white;
+  padding: 0;
+  margin: 0;
+
+}
+.chess-box {
+  height: 640px;
+  width: 640px;
+  margin: auto;
+  margin-top: 50px;
+
+}
+.box1 {
+  height: 80px;
+  width: 80px;
+  background-color: black;
+  color: white;
+  float: left;
+  font-size: 40px;
+  text-align: center;
+}
+
+.box2 {
+  height: 80px;
+  width: 80px;
+  background-color: white;
+  color: black;
+  float: left;
+  font-size: 40px;
+  text-align: center;
+}
